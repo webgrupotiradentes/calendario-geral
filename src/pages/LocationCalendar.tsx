@@ -32,7 +32,7 @@ const LocationCalendar = () => {
   const handleSelectDate = useCallback((date: Date) => { setSelectedDate(date); setCurrentDate(date); }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="workspace-page bg-background">
       <SEO 
         title={`Calendário - ${decodedLocation}`}
         description={`Datas e eventos importantes para o local ${decodedLocation} no calendário acadêmico da Universidade Tiradentes.`}
@@ -56,7 +56,7 @@ const LocationCalendar = () => {
         }}
       />
       <Header />
-      <main className="container mx-auto px-4 py-6 lg:py-8">
+      <main className="workspace-content">
         <div className="flex items-center gap-3 mb-6">
           <Link to="/">
             <Button variant="ghost" size="icon" className="h-9 w-9 rounded-lg">
